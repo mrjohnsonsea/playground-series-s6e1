@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data & generated outputs (download from Kaggle; see README)
+data/
