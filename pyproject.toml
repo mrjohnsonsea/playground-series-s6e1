@@ -1,7 +1,7 @@
 [project]
 name = "playground-series-s6e1"
 version = "0.1.0"
-description = "Add your description here"
+description = "Kaggle Playground Series project predicting student test scores."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
